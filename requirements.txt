@@ -1,0 +1,6 @@
+google-genai>=3.0.0
+python-dotenv
+pypdf
+python-docx
+streamlit
+gradio
